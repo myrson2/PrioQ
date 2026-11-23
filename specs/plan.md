@@ -184,7 +184,7 @@ Expected: 5 passed.
 ### Task 4: Security, authentication, and `/users/me` (~2.5 hrs)
 
 **Files:**
-- Create: `app/core/security.py`, `app/users/schemas.py`, `app/users/router.py`, `app/auth/__init__.py`, `app/auth/router.py`, `app/auth/dependencies.py`, `app/main.py`
+- Create: `app/core/security.py`, `app/users/schemas.py`, `app/users/router.py`, `app/auth/__init__.py`, `app/auth/router.py`, `../app/dependencies.py`, `app/main.py`
 - Modify: `../tests/conftest.py` (add `client`, `make_user`, `auth_headers`)
 - Test: `tests/test_auth.py`, `tests/test_users.py`
 

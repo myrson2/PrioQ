@@ -41,3 +41,12 @@ class User(Base):
         cascade="all, delete-orphan",
         passive_deletes=True,
     )
+
+class UserLogin:
+    email: Mapped[str] = mapped_column(
+        String(320), nullable=False, unique=True, index=True
+    )
+    password: Mapped[str] = mapped_column(String(255), nullable=False)
+
+class UserResponse:
+    pass

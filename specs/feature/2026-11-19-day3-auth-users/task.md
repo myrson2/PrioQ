@@ -20,7 +20,7 @@ Day 3 is the trust boundary for every later route. Do not add course/task endpoi
 - No new dependencies; sync `def` endpoints; no git commits.
 
 **Files to Create/Modify:**
-- Create: `app/core/security.py`, `app/users/schemas.py`, `app/users/router.py`, `app/auth/__init__.py`, `app/auth/router.py`, `app/auth/dependencies.py`, `app/main.py`, `tests/test_auth.py`, `tests/test_users.py`
+- Create: `app/core/security.py`, `app/users/schemas.py`, `app/users/router.py`, `app/auth/__init__.py`, `app/auth/router.py`, `../../../app/dependencies.py`, `app/main.py`, `tests/test_auth.py`, `tests/test_users.py`
 - Modify: `tests/conftest.py`
 
 **Specification & Interface Requirements:**
@@ -43,7 +43,7 @@ Day 3 is the trust boundary for every later route. Do not add course/task endpoi
 1. Write `tests/test_auth.py` and `tests/test_users.py` with the cases above.
 2. Run `uv run pytest tests/test_auth.py tests/test_users.py -v` → expect FAIL (import errors).
 3. Implement `app/core/security.py` and `app/users/schemas.py`.
-4. Implement `app/auth/dependencies.py`, `app/auth/router.py`.
+4. Implement `../../../app/dependencies.py`, `app/auth/router.py`.
 5. Implement `app/users/router.py`, `app/main.py`.
 6. Extend `tests/conftest.py` with `client`, `make_user`, `auth_headers`.
 7. Run `uv run pytest tests/test_auth.py tests/test_users.py -v` → expect PASS.

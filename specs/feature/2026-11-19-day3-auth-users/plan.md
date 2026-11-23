@@ -44,7 +44,7 @@ Day 2 is complete: `taskqueue` and `taskqueue_test` exist, `uv run alembic upgra
 ### Task 4: Security, auth routes, and `/users/me` (~2.5h)
 
 **Files:**
-- Create: `app/core/security.py`, `app/users/schemas.py`, `app/users/router.py`, `app/auth/__init__.py`, `app/auth/router.py`, `app/auth/dependencies.py`, `app/main.py`
+- Create: `app/core/security.py`, `app/users/schemas.py`, `app/users/router.py`, `app/auth/__init__.py`, `app/auth/router.py`, `../../../app/dependencies.py`, `app/main.py`
 - Modify: `tests/conftest.py`
 - Test: `tests/test_auth.py`, `tests/test_users.py`
 
@@ -63,7 +63,7 @@ Day 2 is complete: `taskqueue` and `taskqueue_test` exist, `uv run alembic upgra
   Run: `uv run pytest tests/test_auth.py tests/test_users.py -v`  
   Expected: FAIL (modules do not exist).
 - [ ] **Step 3: Implement `app/core/security.py` and `app/users/schemas.py`**
-- [ ] **Step 4: Implement `app/auth/dependencies.py` and `app/auth/router.py`**
+- [ ] **Step 4: Implement `../../../app/dependencies.py` and `app/auth/router.py`**
 - [ ] **Step 5: Implement `app/users/router.py` and `app/main.py`**
 - [ ] **Step 6: Extend `tests/conftest.py` with client/user/token fixtures**
 - [ ] **Step 7: Verify pass**  
